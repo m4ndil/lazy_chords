@@ -1,18 +1,98 @@
 {
   "id": "cold-mess",
   "title": "Cold Mess",
-  "artist": "",
-  "key": "",
-  "capo": 0,
+  "artist": "Prateek Kuhad",
+  "key": "G",
+  "capo": 3,
   "strumming": "",
   "sections": [
     {
       "name": "Verse 1",
+      "lines": [
+        "When I feel [G]cold",
+        "I'll keep you [C/G]close",
+        "And if I could [G]hold you",
+        "And take you [C/G]home"
+      ]
+    },
+    {
+      "name": "Verse 2",
+      "lines": [
+        "When at [G]night",
+        "Your toes touch [C/G]mine",
+        "I'll sing you to [G]sleep",
+        "If you were [C/G]mine to keep"
+      ]
+    },
+    {
+      "name": "Chorus",
+      "lines": [
+        "[Dadd4/A]I wish I could leave you my [C/G]love",
+        "But my heart is a [G]mess",
+        "[Dadd4/A]My days, they begin with your [C/G]name",
+        "And nights end with your [G]breath",
+        "[Dadd4/A]I wish I could leave you my [C/G]love",
+        "But my heart is a [G]mess",
+        "[Dadd4/A]My days, they begin with your [C/G]name",
+        "And nights end with your [G]breath",
+        "With your breath"
+      ]
+    },
+    {
+      "name": "Verse 3",
+      "lines": [
+        "To sway just [G]like",
+        "It was Friday [C/G]night",
+        "And all the [G]lights",
+        "Will blind me [C/G]dry",
+        "And my [G]lullaby",
+        "Is your [C/G]sigh",
+        "And I can [G]feel it",
+        "When you [C/G]cry"
+      ]
+    },
+    {
+      "name": "Chorus",
+      "lines": [
+        "[Dadd4/A]I wish I could leave you my [C/G]love",
+        "But my heart is a [G]mess",
+        "[Dadd4/A]My days, they begin with your [C/G]name",
+        "And nights end with your [G]breath",
+        "[Dadd4/A]I wish I could leave you my [C/G]love",
+        "But my heart is a [G]mess",
+        "[Dadd4/A]My days, they begin with your [C/G]name",
+        "And nights end with your [G]breath",
+        "With your breath"
+      ]
+    },
+    {
+      "name": "Instrumental",
       "lines": []
     },
     {
       "name": "Chorus",
-      "lines": []
+      "lines": [
+        "[Dadd4/A]I wish I could leave you my [C/G]love",
+        "But my heart is a [G]mess",
+        "[Dadd4/A]My days, they begin with your [C/G]name",
+        "And nights end with your [G]breath",
+        "[Dadd4/A]I wish I could leave you my [C/G]love",
+        "But my heart is a [G]mess",
+        "[Dadd4/A]My days, they begin with your [C/G]name",
+        "And nights end with your [G]breath",
+        "With your breath"
+      ]
+    },
+    {
+      "name": "Outro",
+      "lines": [
+        "When I feel [G]cold",
+        "I'll keep you [C/G]close",
+        "And if I could [G]hold you",
+        "And take you [C/G]home",
+        "And if I could [G]hold you",
+        "And take you [C/G]home"
+      ]
     }
   ]
 }
