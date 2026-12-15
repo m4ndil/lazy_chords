@@ -1,10 +1,10 @@
 [
   {
-    "id": "500-miles",
-    "title": "500 miles",
-    "artist": "Peter, Paul and Mary",
-    "file": "songs/500miles.json"
-  },
+  "id": "500-miles",
+  "title": "500 Miles",
+  "artist": "Hedy West",
+  "file": "songs/500miles.json"
+},
   {
     "id": "a-mai-re-hawa-ko-lahar",
     "title": "A Mai Re (Hawa Ko Lahar)",
