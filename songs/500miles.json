@@ -1,1 +1,50 @@
-a
+{
+  "id": "500-miles",
+  "title": "500 Miles",
+  "artist": "Hedy West",
+  "key": "G",
+  "capo": 24,
+  "strumming": "DDU UDU",
+  "sections": [
+    {
+      "name": "Intro",
+      "lines": [
+        "[G] [Em] [Am] [C] [Am] [D] [G]"
+      ]
+    },
+    {
+      "name": "Verse 1",
+      "lines": [
+        "[G]If you miss the train I'm [Em]on, you will [Am]know that I am [C]gone",
+        "You can [Am]hear the whistle [C]blow a hundred [D]miles [D7]",
+        "A hundred [G]miles, a hundred [Em]miles, a hundred [Am]miles, a hundred [C]miles",
+        "You can [Am]hear the whistle [D]blow a hundred [G]miles"
+      ]
+    },
+    {
+      "name": "Verse 2",
+      "lines": [
+        "Lord I'm [G]one, Lord I'm [Em]two, Lord I'm [Am]three, Lord I'm [C]four",
+        "Lord I'm [Am]five hundred [C]miles away from [D]home [D7]",
+        "500 [G]miles, 500 [Em]miles, 500 [Am]miles, 500 [C]miles",
+        "Lord I'm [Am]five hundred [D]miles away from [G]home"
+      ]
+    },
+    {
+      "name": "Verse 3",
+      "lines": [
+        "Not a [G]shirt on my [Em]back, not a [Am]penny to my [C]name",
+        "Lord I [Am]can't go a [C]home this a [D]way [D7]",
+        "This a [G]way, this a [Em]way, this a [Am]way, this a [C]way",
+        "Lord I [Am]can't go a [D]home this a [G]way"
+      ]
+    },
+    {
+      "name": "Outro",
+      "lines": [
+        "[G]If you miss the train I'm [Em]on, you will [Am]know that I am [C]gone",
+        "You can [Am]hear the whistle [D]blow a hundred [G]miles"
+      ]
+    }
+  ]
+}
