@@ -1,5 +1,11 @@
 [
   {
+  "id": "perfect",
+  "title": "Perfect",
+  "artist": "Ed Sheeran",
+  "file": "songs/perfect.json"
+},
+  {
   "id": "500-miles",
   "title": "500 Miles",
   "artist": "Hedy West",
